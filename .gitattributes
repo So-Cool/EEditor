@@ -1,0 +1,2 @@
+# Test saves must stay byte-identical: never diff, merge or convert line endings.
+Packages/EEditorCore/Tests/EEditorCoreTests/Fixtures/Saves/** binary

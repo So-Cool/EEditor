@@ -1,0 +1,48 @@
+# XcodeGen spec; run `xcodegen generate` to create EEditor.xcodeproj.
+name: EEditor
+options:
+  bundleIdPrefix: me.kcpr
+  deploymentTarget:
+    macOS: "14.0"
+  createIntermediateGroups: true
+packages:
+  EEditorCore:
+    path: Packages/EEditorCore
+settings:
+  base:
+    SWIFT_VERSION: "6.0"
+    SWIFT_STRICT_CONCURRENCY: complete
+    MACOSX_DEPLOYMENT_TARGET: "14.0"
+targets:
+  EEditor:
+    type: application
+    platform: macOS
+    sources: [EEditor]
+    dependencies:
+      - package: EEditorCore
+    # Merged with the generated Info.plist (GENERATE_INFOPLIST_FILE).
+    # Opt out of Game Mode, which MacOS otherwise turns on in full screen.
+    info:
+      path: EEditor/Info.plist
+      properties:
+        GCSupportsGameMode: false
+        CFBundleShortVersionString: $(MARKETING_VERSION)
+        CFBundleVersion: $(CURRENT_PROJECT_VERSION)
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: me.kcpr.EEditor
+        PRODUCT_NAME: EEditor
+        MARKETING_VERSION: "0.1"
+        CURRENT_PROJECT_VERSION: "1"
+        ASSETCATALOG_COMPILER_APPICON_NAME: AppIcon
+        GENERATE_INFOPLIST_FILE: YES
+        # Interface strings go in EEditor/Localizable.xcstrings (English only for now).
+        SWIFT_EMIT_LOC_STRINGS: YES
+        LOCALIZATION_PREFERS_STRING_CATALOGS: YES
+        INFOPLIST_KEY_CFBundleDisplayName: EEditor
+        # A game category makes MacOS turn on Game Mode in full screen.
+        INFOPLIST_KEY_LSApplicationCategoryType: public.app-category.utilities
+        INFOPLIST_KEY_NSHumanReadableCopyright: "Copyright © 2026 Kacper Sokol. Free software under the GNU GPL v3."
+        ENABLE_HARDENED_RUNTIME: YES
+        CODE_SIGN_IDENTITY: "-"
+        CODE_SIGN_STYLE: Manual

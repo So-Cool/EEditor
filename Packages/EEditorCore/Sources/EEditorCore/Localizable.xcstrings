@@ -1,0 +1,1119 @@
+{
+  "sourceLanguage" : "en",
+  "strings" : {
+    "%@ %@ (needs %@)" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "%1$@ %2$@ (needs %3$@)"
+          }
+        }
+      }
+    },
+    "%@ %@ with items (needs %@)" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "%1$@ %2$@ with items (needs %3$@)"
+          }
+        }
+      }
+    },
+    "%@ (vs %@)" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "%1$@ (vs %2$@)"
+          }
+        }
+      }
+    },
+    "%@ didn't read back correctly after writing." : {
+
+    },
+    "%@ does something for a while rather than for good, so EEditor can't add it. Take it in the game." : {
+
+    },
+    "%@ hasn't been taken." : {
+
+    },
+    "%@ in this save couldn't be read completely, so edits to containers and the save's own texts (biographies, names) can't be saved: the copy would lose part of it." : {
+
+    },
+    "%@ is already in the spellbook." : {
+
+    },
+    "%@ saved" : {
+
+    },
+    "%lld %@ level × %lld" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "%1$lld %2$@ level × %3$lld"
+          }
+        }
+      }
+    },
+    "%lld %@ levels × %lld" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "%1$lld %2$@ levels × %3$lld"
+          }
+        }
+      }
+    },
+    "%lld saved" : {
+
+    },
+    "+ %lld %@" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "+ %1$lld %2$@"
+          }
+        }
+      }
+    },
+    "= %lld %@" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "= %1$lld %2$@"
+          }
+        }
+      }
+    },
+    "A name can be at most 32 bytes (fewer characters with accents or other scripts)." : {
+
+    },
+    "A name can't be empty." : {
+
+    },
+    "A save named “%@” already exists." : {
+
+    },
+    "A variable name needs 1–32 letters, digits or underscores." : {
+
+    },
+    "Absolute duration" : {
+
+    },
+    "After a delay" : {
+
+    },
+    "After duration" : {
+
+    },
+    "Alignment 0x%@" : {
+
+    },
+    "Alignment: %@" : {
+
+    },
+    "All level %lld slots are already filled." : {
+
+    },
+    "Ammunition" : {
+
+    },
+    "Amulet" : {
+
+    },
+    "Anarchists" : {
+
+    },
+    "Annah" : {
+
+    },
+    "Armor" : {
+
+    },
+    "Armour" : {
+
+    },
+    "Arrow" : {
+
+    },
+    "At a time of day" : {
+
+    },
+    "Attack (backslash)" : {
+
+    },
+    "Attack (jab)" : {
+
+    },
+    "Attack (slash)" : {
+
+    },
+    "Attacked" : {
+
+    },
+    "Axe" : {
+
+    },
+    "Backpack" : {
+
+    },
+    "Belt" : {
+
+    },
+    "Bolt" : {
+
+    },
+    "Book" : {
+
+    },
+    "Boots" : {
+
+    },
+    "Bow" : {
+
+    },
+    "Bracers" : {
+
+    },
+    "Breath" : {
+
+    },
+    "Buckler" : {
+
+    },
+    "Bullet" : {
+
+    },
+    "CHA" : {
+
+    },
+    "CON" : {
+
+    },
+    "Candle" : {
+
+    },
+    "Cast" : {
+
+    },
+    "Chaosmen" : {
+
+    },
+    "Chaotic Evil" : {
+
+    },
+    "Chaotic Good" : {
+
+    },
+    "Chaotic Neutral" : {
+
+    },
+    "Charisma" : {
+
+    },
+    "Charisma %lld" : {
+
+    },
+    "Class %@" : {
+
+    },
+    "Class %u" : {
+
+    },
+    "Class: %@" : {
+
+    },
+    "Cloak" : {
+
+    },
+    "Club" : {
+
+    },
+    "Completed quest" : {
+
+    },
+    "Condition %@" : {
+
+    },
+    "Conjure" : {
+
+    },
+    "Constitution" : {
+
+    },
+    "Constitution %lld" : {
+
+    },
+    "Constitution (%@)" : {
+
+    },
+    "Constitution (%@, %@)" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "Constitution (%1$@, %2$@)"
+          }
+        }
+      }
+    },
+    "Constitution (%lld level × %lld)" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "Constitution (%1$lld level × %2$lld)"
+          }
+        }
+      }
+    },
+    "Constitution (%lld levels × %lld / %lld classes)" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "Constitution (%1$lld levels × %2$lld / %3$lld classes)"
+          }
+        }
+      }
+    },
+    "Constitution (%lld levels × %lld)" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "Constitution (%1$lld levels × %2$lld)"
+          }
+        }
+      }
+    },
+    "Container" : {
+
+    },
+    "Couldn't create a folder next to the save: %@" : {
+
+    },
+    "Crossbow" : {
+
+    },
+    "DEX" : {
+
+    },
+    "Dagger" : {
+
+    },
+    "Dak'kon" : {
+
+    },
+    "Dart" : {
+
+    },
+    "Day %lld, hour %lld" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "Day %1$lld, hour %2$lld"
+          }
+        }
+      }
+    },
+    "Death" : {
+
+    },
+    "Delayed, then duration" : {
+
+    },
+    "Delayed, then permanent" : {
+
+    },
+    "Delayed, while equipped" : {
+
+    },
+    "Detect illusion" : {
+
+    },
+    "Dexterity" : {
+
+    },
+    "Dexterity %lld" : {
+
+    },
+    "Die" : {
+
+    },
+    "Dies" : {
+
+    },
+    "Drink" : {
+
+    },
+    "Duration" : {
+
+    },
+    "Duration (ticks)" : {
+
+    },
+    "Dustmen" : {
+
+    },
+    "Dwarf" : {
+
+    },
+    "E" : {
+      "comment" : "Compass direction, abbreviated: east"
+    },
+    "Elf" : {
+
+    },
+    "Empty equipment slots can't be filled in Planescape: Torment yet." : {
+
+    },
+    "Equipped" : {
+
+    },
+    "Equipped after duration" : {
+
+    },
+    "Fall-From-Grace" : {
+
+    },
+    "Familiar" : {
+
+    },
+    "Fighter" : {
+
+    },
+    "Fighter/Mage" : {
+
+    },
+    "Fighter/Thief" : {
+
+    },
+    "Find traps" : {
+
+    },
+    "Flail" : {
+
+    },
+    "Food" : {
+
+    },
+    "Fur" : {
+
+    },
+    "Gem" : {
+
+    },
+    "Gender %@" : {
+
+    },
+    "Get up" : {
+
+    },
+    "Gloves" : {
+
+    },
+    "Gnome" : {
+
+    },
+    "Godsmen" : {
+
+    },
+    "Gold" : {
+
+    },
+    "Great sword" : {
+
+    },
+    "HP below 10%" : {
+
+    },
+    "HP below 25%" : {
+
+    },
+    "HP below 50%" : {
+
+    },
+    "HP below a percentage" : {
+
+    },
+    "HP below a value" : {
+
+    },
+    "Hair" : {
+
+    },
+    "Halberd" : {
+
+    },
+    "Half-Elf" : {
+
+    },
+    "Half-Orc" : {
+
+    },
+    "Halfling" : {
+
+    },
+    "Hammer" : {
+
+    },
+    "Hand-to-hand weapon" : {
+
+    },
+    "Hat" : {
+
+    },
+    "Head turn" : {
+
+    },
+    "Headgear" : {
+
+    },
+    "Helmet" : {
+
+    },
+    "Helpless" : {
+
+    },
+    "Hide in shadows" : {
+
+    },
+    "Hit" : {
+
+    },
+    "Hit by anyone" : {
+
+    },
+    "Hostile" : {
+
+    },
+    "Human" : {
+
+    },
+    "INT" : {
+
+    },
+    "Ignus" : {
+
+    },
+    "In Planescape: Torment this slot only takes another %@ for now." : {
+
+    },
+    "Indeps" : {
+
+    },
+    "Information" : {
+
+    },
+    "Innate" : {
+
+    },
+    "Intelligence" : {
+
+    },
+    "Intelligence %lld" : {
+
+    },
+    "Inventory %lld" : {
+
+    },
+    "Journal entry #%@" : {
+
+    },
+    "Key" : {
+
+    },
+    "Kills someone" : {
+
+    },
+    "Kit: %@" : {
+
+    },
+    "Large shield" : {
+
+    },
+    "Large sword" : {
+
+    },
+    "Lawful Evil" : {
+
+    },
+    "Lawful Good" : {
+
+    },
+    "Lawful Neutral" : {
+
+    },
+    "Leather" : {
+
+    },
+    "Left ring" : {
+
+    },
+    "Lens" : {
+
+    },
+    "Level %lld" : {
+
+    },
+    "Level %lld (needs %lld)" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "Level %1$lld (needs %2$lld)"
+          }
+        }
+      }
+    },
+    "Mace" : {
+
+    },
+    "Mage" : {
+
+    },
+    "Mage/Thief" : {
+
+    },
+    "Magic weapon" : {
+
+    },
+    "Major" : {
+
+    },
+    "Medium shield" : {
+
+    },
+    "Mercykillers" : {
+
+    },
+    "Metal" : {
+
+    },
+    "Minor" : {
+
+    },
+    "Miscellaneous" : {
+
+    },
+    "Morning star" : {
+
+    },
+    "Morte" : {
+
+    },
+    "Move silently" : {
+
+    },
+    "Multiplayer" : {
+
+    },
+    "N" : {
+      "comment" : "Compass direction, abbreviated: north"
+    },
+    "NE" : {
+      "comment" : "Compass direction, abbreviated: north-east"
+    },
+    "NW" : {
+      "comment" : "Compass direction, abbreviated: north-west"
+    },
+    "Nameless One" : {
+
+    },
+    "Neutral" : {
+
+    },
+    "Neutral Evil" : {
+
+    },
+    "Neutral Good" : {
+
+    },
+    "No faction" : {
+
+    },
+    "No launcher for this ammunition in the weapon slots." : {
+
+    },
+    "No stars in %@'s proficiency: the game's penalty for that isn't included." : {
+
+    },
+    "Nordom" : {
+
+    },
+    "Not %@" : {
+
+    },
+    "Not in a slot" : {
+
+    },
+    "Not on the record screen: %@" : {
+
+    },
+    "Note" : {
+
+    },
+    "Only %@" : {
+
+    },
+    "Only weapon and quiver slots can be selected." : {
+
+    },
+    "Opcode %@" : {
+
+    },
+    "Open locks" : {
+
+    },
+    "Other" : {
+
+    },
+    "Party (not selected)" : {
+
+    },
+    "Party member %lld's data couldn't be read, so it can't be edited." : {
+
+    },
+    "Party member %lld's name comes from the game's text, so it can't be renamed in the save." : {
+
+    },
+    "Permanent" : {
+
+    },
+    "Permanent after duration" : {
+
+    },
+    "Permanent until death" : {
+
+    },
+    "Pick pockets" : {
+
+    },
+    "Poisoned" : {
+
+    },
+    "Polymorph" : {
+
+    },
+    "Potion" : {
+
+    },
+    "Priest" : {
+
+    },
+    "Quarterstaff" : {
+
+    },
+    "Quest" : {
+
+    },
+    "Quick item %lld" : {
+
+    },
+    "Quick items" : {
+
+    },
+    "Quick slots only take items you can use, such as potions, scrolls and wands." : {
+
+    },
+    "Quiver %lld" : {
+
+    },
+    "Race %@" : {
+
+    },
+    "Race: %@" : {
+
+    },
+    "Ready" : {
+
+    },
+    "Right ring" : {
+
+    },
+    "Ring" : {
+
+    },
+    "S" : {
+      "comment" : "Compass direction, abbreviated: south"
+    },
+    "SE" : {
+      "comment" : "Compass direction, abbreviated: south-east"
+    },
+    "STR" : {
+
+    },
+    "SW" : {
+      "comment" : "Compass direction, abbreviated: south-west"
+    },
+    "Scroll" : {
+
+    },
+    "Sees an enemy" : {
+
+    },
+    "Selected" : {
+
+    },
+    "Sensates" : {
+
+    },
+    "Set traps" : {
+
+    },
+    "Shield" : {
+
+    },
+    "Shoot" : {
+
+    },
+    "Siege of Dragonspear" : {
+
+    },
+    "Siege of Dragonspear multiplayer" : {
+
+    },
+    "Single player" : {
+
+    },
+    "Skin" : {
+
+    },
+    "Sling" : {
+
+    },
+    "Slot %lld" : {
+
+    },
+    "Slot %lld is empty." : {
+
+    },
+    "Small shield" : {
+
+    },
+    "Small sword" : {
+
+    },
+    "Someone dies" : {
+
+    },
+    "Someone within 10" : {
+
+    },
+    "Someone within 4" : {
+
+    },
+    "Someone within range" : {
+
+    },
+    "Spear" : {
+
+    },
+    "Spell Sequencer" : {
+
+    },
+    "Spell state" : {
+
+    },
+    "Spells" : {
+
+    },
+    "Stand" : {
+
+    },
+    "State check" : {
+
+    },
+    "Stealth" : {
+
+    },
+    "Strength" : {
+
+    },
+    "Strength %@" : {
+
+    },
+    "Takes damage" : {
+
+    },
+    "Tattoo" : {
+
+    },
+    "Telescope" : {
+
+    },
+    "That isn't a weapon." : {
+
+    },
+    "That isn't an item slot." : {
+
+    },
+    "The %@ is full (%u items)." : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "The %1$@ is full (%2$u items)."
+          }
+        }
+      }
+    },
+    "The %@ only takes %@." : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "The %1$@ only takes %2$@."
+          }
+        }
+      }
+    },
+    "The %@ slot only takes %@." : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "The %1$@ slot only takes %2$@."
+          }
+        }
+      }
+    },
+    "The game fills the magic weapon slot itself." : {
+
+    },
+    "The game has no spell %@." : {
+
+    },
+    "The save “%@” is no longer where it was opened from (moved or deleted), so no copy could be made. Open it again from its new place." : {
+
+    },
+    "The shield slot only takes shields and one-handed weapons." : {
+
+    },
+    "The slot is empty." : {
+
+    },
+    "There's already a variable %@." : {
+
+    },
+    "There's no ammunition for it in the quiver." : {
+
+    },
+    "There's no effect %lld." : {
+
+    },
+    "There's no item slot %lld." : {
+
+    },
+    "There's no journal entry %lld." : {
+
+    },
+    "There's no party member %lld." : {
+
+    },
+    "There's no spell %lld." : {
+
+    },
+    "There's no spell level %lld for this kind of spell." : {
+
+    },
+    "There's nothing in the weapon slots to fire it with." : {
+
+    },
+    "Thief" : {
+
+    },
+    "This character can't hold any more items." : {
+
+    },
+    "This character stores effects in the older format (EFF V1), which can't hold this effect's fields." : {
+
+    },
+    "This character's memorized spells are stored in an unusual way, so EEditor leaves them alone." : {
+
+    },
+    "This game's inventory doesn't record a selected weapon." : {
+
+    },
+    "Timing %@" : {
+
+    },
+    "True Neutral" : {
+
+    },
+    "Turned" : {
+
+    },
+    "Twitch / Sleep" : {
+
+    },
+    "Type %@" : {
+
+    },
+    "Vhailor" : {
+
+    },
+    "W" : {
+      "comment" : "Compass direction, abbreviated: west"
+    },
+    "WIS" : {
+
+    },
+    "Walk" : {
+
+    },
+    "Wand" : {
+
+    },
+    "Wands" : {
+
+    },
+    "Weapon %lld" : {
+
+    },
+    "Weapons" : {
+
+    },
+    "While equipped" : {
+
+    },
+    "Wisdom" : {
+
+    },
+    "Wisdom %lld" : {
+
+    },
+    "With different levels in each class, the game's split of the Constitution bonus may differ." : {
+
+    },
+    "Wizard" : {
+
+    },
+    "amulets" : {
+
+    },
+    "armor and robes" : {
+
+    },
+    "arrows, bolts and bullets" : {
+
+    },
+    "at most %lld, the maximum" : {
+
+    },
+    "belts" : {
+
+    },
+    "boots" : {
+
+    },
+    "bracers and gauntlets" : {
+
+    },
+    "certain kinds of items" : {
+
+    },
+    "character %@" : {
+
+    },
+    "class %@" : {
+
+    },
+    "cloaks" : {
+
+    },
+    "contingency %lld" : {
+
+    },
+    "crushing" : {
+
+    },
+    "effect" : {
+
+    },
+    "exceptional %@" : {
+
+    },
+    "group %@" : {
+
+    },
+    "headgear" : {
+
+    },
+    "main hand, two-weapon style (%@)" : {
+
+    },
+    "missile" : {
+
+    },
+    "no creature data" : {
+
+    },
+    "no stars" : {
+
+    },
+    "none" : {
+
+    },
+    "off-hand, two-weapon style (%@)" : {
+
+    },
+    "piercing" : {
+
+    },
+    "player-made characters" : {
+
+    },
+    "proficiency (%@)" : {
+
+    },
+    "rings" : {
+
+    },
+    "slashing" : {
+
+    },
+    "weapon" : {
+
+    },
+    "weapons" : {
+
+    },
+    "× %lld%% %@" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "× %1$lld%% %2$@"
+          }
+        }
+      }
+    },
+    "“%@” holds more files than a save does, so EEditor didn't open it. Open the save's own folder (the one with BALDUR.gam and BALDUR.SAV)." : {
+
+    },
+    "“%@” kept changing while EEditor read it (is the game saving into it?). Try again once the game has finished saving." : {
+
+    },
+    "− %lld %@" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "− %1$lld %2$@"
+          }
+        }
+      }
+    }
+  },
+  "version" : "1.0"
+}

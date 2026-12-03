@@ -1,0 +1,1751 @@
+{
+  "sourceLanguage" : "en",
+  "strings" : {
+    "" : {
+
+    },
+    " " : {
+
+    },
+    "%" : {
+
+    },
+    "%@\n\nThe original save wasn't changed, and your edits are still here." : {
+
+    },
+    "%@ %@" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "%1$@ %2$@"
+          }
+        }
+      }
+    },
+    "%@ %@, level %@" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "%1$@ %2$@, level %3$@"
+          }
+        }
+      }
+    },
+    "%@ %lld" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "%1$@ %2$lld"
+          }
+        }
+      }
+    },
+    "%@ (%@)" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "%1$@ (%2$@)"
+          }
+        }
+      }
+    },
+    "%@ (in use)" : {
+
+    },
+    "%@ (original)" : {
+
+    },
+    "%@ (original, inactive)" : {
+
+    },
+    "%@ Dexterity" : {
+
+    },
+    "%@ Don't Save discards the edits." : {
+
+    },
+    "%@ as the inventory screen shows them" : {
+
+    },
+    "%@ can use this" : {
+
+    },
+    "%@ can use this (Use Any Item)" : {
+
+    },
+    "%@ can't use this" : {
+
+    },
+    "%@ couldn't be read, so a biography of your own can't be kept in this save." : {
+
+    },
+    "%@ in game" : {
+
+    },
+    "%@ isn't installed where EEditor can find it. Set its folder in Settings to show names." : {
+
+    },
+    "%@ per class (%@)" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "%1$@ per class (%2$@)"
+          }
+        }
+      }
+    },
+    "%@ race" : {
+
+    },
+    "%@ · %@" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "%1$@ · %2$@"
+          }
+        }
+      }
+    },
+    "%@ — Empty" : {
+
+    },
+    "%@, %@, facing %@" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "%1$@, %2$@, facing %3$@"
+          }
+        }
+      }
+    },
+    "%@: " : {
+
+    },
+    "%@: %@ in game" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "%1$@: %2$@ in game"
+          }
+        }
+      }
+    },
+    "%@: the stars kept from the original class." : {
+
+    },
+    "%@: the stars of the new class." : {
+
+    },
+    "%d" : {
+
+    },
+    "%lld" : {
+
+    },
+    "%lld Wisdom" : {
+
+    },
+    "%lld effects removed" : {
+
+    },
+    "%lld effects selected" : {
+
+    },
+    "%lld entries" : {
+
+    },
+    "%lld entries removed" : {
+
+    },
+    "%lld items" : {
+
+    },
+    "%lld memorized · %lld slots%@: the game may drop the extra %lld" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "%1$lld memorized · %2$lld slots%3$@: the game may drop the extra %4$lld"
+          }
+        }
+      }
+    },
+    "%lld of %lld" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "%1$lld of %2$lld"
+          }
+        }
+      }
+    },
+    "%lld of %lld ready · %lld slots%@" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "%1$lld of %2$lld ready · %3$lld slots%4$@"
+          }
+        }
+      }
+    },
+    "%lld of %lld uses ready" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "%1$lld of %2$lld uses ready"
+          }
+        }
+      }
+    },
+    "%lld saved" : {
+
+    },
+    "%lld saves" : {
+
+    },
+    "%lld spells" : {
+
+    },
+    "%lld stars" : {
+
+    },
+    "%lld variables" : {
+
+    },
+    "%lld variables removed" : {
+
+    },
+    "%lld×" : {
+
+    },
+    "%u" : {
+
+    },
+    "%u " : {
+
+    },
+    "+%lld" : {
+
+    },
+    "/" : {
+
+    },
+    "1 dispellable, 2 bypasses magic resistance" : {
+
+    },
+    "1 effect removed" : {
+
+    },
+    "1 entry" : {
+
+    },
+    "1 entry removed" : {
+
+    },
+    "1 save" : {
+
+    },
+    "1 variable removed" : {
+
+    },
+    "A GIF can't hold the half-transparent shadow: it comes out black." : {
+
+    },
+    "Abilities" : {
+
+    },
+    "About %@" : {
+
+    },
+    "Above the class's maximum of %lld" : {
+
+    },
+    "Above the game's cap of %@" : {
+
+    },
+    "Accept" : {
+
+    },
+    "Acid" : {
+
+    },
+    "Action" : {
+
+    },
+    "Active" : {
+
+    },
+    "Add" : {
+
+    },
+    "Add Ability…" : {
+
+    },
+    "Add Effect…" : {
+
+    },
+    "Add Entry to Chapter %lld…" : {
+
+    },
+    "Add Entry…" : {
+
+    },
+    "Add Item…" : {
+
+    },
+    "Add Spell…" : {
+
+    },
+    "Add Use" : {
+
+    },
+    "Add Variable…" : {
+
+    },
+    "Add a Journal Entry" : {
+
+    },
+    "Add a game string as an entry" : {
+
+    },
+    "Add a level %lld %@ spell" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "Add a level %1$lld %2$@ spell"
+          }
+        }
+      }
+    },
+    "Add a level %lld spell to the spellbook" : {
+
+    },
+    "Add a spell to the spellbook first" : {
+
+    },
+    "Add a variable" : {
+
+    },
+    "Add an effect" : {
+
+    },
+    "Add an entry with + below." : {
+
+    },
+    "Add an innate ability" : {
+
+    },
+    "Add an innate ability (high-level abilities included)" : {
+
+    },
+    "Add an item (double-click, Return)" : {
+
+    },
+    "Add an item…" : {
+
+    },
+    "Add one with + below, or paste effects copied from another character." : {
+
+    },
+    "Add to Spellbook" : {
+
+    },
+    "Add to the container" : {
+
+    },
+    "Add…" : {
+
+    },
+    "Alignment" : {
+
+    },
+    "Alignments" : {
+
+    },
+    "All Saves" : {
+
+    },
+    "All for %@; %@ stays at level %@" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "All for %1$@; %2$@ stays at level %3$@"
+          }
+        }
+      }
+    },
+    "Also" : {
+
+    },
+    "Animation" : {
+
+    },
+    "Animation 0x%@" : {
+
+    },
+    "Anyone can use it." : {
+
+    },
+    "Appearance…" : {
+
+    },
+    "Applied as effects rather than cast from the spellbook" : {
+
+    },
+    "Armor class" : {
+
+    },
+    "Armour" : {
+
+    },
+    "As in Game (%@)" : {
+
+    },
+    "At most 200 matches are listed; more words narrow it down." : {
+
+    },
+    "Attacks" : {
+
+    },
+    "Back and forth" : {
+
+    },
+    "Back to Saves" : {
+
+    },
+    "Back to the list of %@ saves" : {
+
+    },
+    "Background" : {
+
+    },
+    "Backwards" : {
+
+    },
+    "Base max HP" : {
+
+    },
+    "Biography" : {
+
+    },
+    "CHA" : {
+
+    },
+    "CON" : {
+
+    },
+    "Campaign" : {
+
+    },
+    "Can be taken once" : {
+
+    },
+    "Can't use" : {
+
+    },
+    "Can't use: %@" : {
+
+    },
+    "Cancel" : {
+
+    },
+    "Caster group" : {
+
+    },
+    "Caster level" : {
+
+    },
+    "Casts left" : {
+
+    },
+    "Change Item…" : {
+
+    },
+    "Change the item (double-click, Return)" : {
+
+    },
+    "Changed" : {
+
+    },
+    "Changed (not saved yet)" : {
+
+    },
+    "Chapter" : {
+
+    },
+    "Chapter %lld" : {
+
+    },
+    "Character" : {
+
+    },
+    "Characters" : {
+
+    },
+    "Charges" : {
+
+    },
+    "Charges (the item has %lld when new)" : {
+
+    },
+    "Charges / Qty" : {
+
+    },
+    "Choose" : {
+
+    },
+    "Choose a Game" : {
+
+    },
+    "Choose a game" : {
+
+    },
+    "Choose a game in the sidebar or the Game menu to see its saves, or open a save folder (or drop one here). Edits are saved as a new copy; the original is never changed." : {
+
+    },
+    "Choose an item for %@" : {
+
+    },
+    "Choose the folder that contains chitin.key and engine.lua." : {
+
+    },
+    "Choose which game this save is from first." : {
+
+    },
+    "Choose which game this save is from to show names." : {
+
+    },
+    "Class maximum: %lld" : {
+
+    },
+    "Classes" : {
+
+    },
+    "Clear" : {
+
+    },
+    "Clear Slot" : {
+
+    },
+    "Clears fatigue and intoxication." : {
+
+    },
+    "Cold" : {
+
+    },
+    "Colours" : {
+
+    },
+    "Combat" : {
+
+    },
+    "Container" : {
+
+    },
+    "Copies" : {
+
+    },
+    "Copies of this entry in the container (each with the charges or quantity on the left)" : {
+
+    },
+    "Copy" : {
+
+    },
+    "Copy (⌘C)" : {
+
+    },
+    "Couldn't open %@: %@" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "Couldn't open %1$@: %2$@"
+          }
+        }
+      }
+    },
+    "Couldn't open the save" : {
+
+    },
+    "Couldn't read %@ game data: %@" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "Couldn't read %1$@ game data: %2$@"
+          }
+        }
+      }
+    },
+    "Couldn't save" : {
+
+    },
+    "Crushing" : {
+
+    },
+    "Cut" : {
+
+    },
+    "Cut (⌘X)" : {
+
+    },
+    "DEX" : {
+
+    },
+    "Day" : {
+
+    },
+    "Day %@, hour %@" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "Day %1$@, hour %2$@"
+          }
+        }
+      }
+    },
+    "Dice sides" : {
+
+    },
+    "Dice thrown" : {
+
+    },
+    "Discard Changes" : {
+
+    },
+    "Discard Changes…" : {
+
+    },
+    "Discard your changes" : {
+
+    },
+    "Discard your changes to “%@”?" : {
+
+    },
+    "Dispel/resistance" : {
+
+    },
+    "Don't Save" : {
+
+    },
+    "Done" : {
+
+    },
+    "Dual-class proficiencies" : {
+
+    },
+    "Duplicate" : {
+
+    },
+    "Duration" : {
+
+    },
+    "EEditor" : {
+
+    },
+    "EEditor couldn't find where %@ keeps its saves. Set the folder in Settings." : {
+
+    },
+    "EEditor couldn't tell from the save itself." : {
+
+    },
+    "EEditor is experimental. " : {
+
+    },
+    "EEditor reads names and other text from these folders. It never writes to them." : {
+
+    },
+    "Edit" : {
+
+    },
+    "Edit Effect…" : {
+
+    },
+    "Edit Entry…" : {
+
+    },
+    "Edit the effect (double-click, Return)" : {
+
+    },
+    "Edit the entry (double-click, Return)" : {
+
+    },
+    "Effect" : {
+
+    },
+    "Effects" : {
+
+    },
+    "Electricity" : {
+
+    },
+    "Empty" : {
+
+    },
+    "Empty slot" : {
+
+    },
+    "Entries" : {
+
+    },
+    "Every %@ in the party shares these contents (the game keeps one store per kind of container)." : {
+
+    },
+    "Every effort has been made to keep it from corrupting game data: it never overwrites a save and only writes edited copies. But it may still get something wrong, so back up your saves before using it." : {
+
+    },
+    "Everyone" : {
+
+    },
+    "Everyone except party" : {
+
+    },
+    "Everyone except self" : {
+
+    },
+    "Everything goes back to what's in the save. This can't be undone." : {
+
+    },
+    "Exceptional strength" : {
+
+    },
+    "Exceptional strength, at 18 (100 is 18/00)" : {
+
+    },
+    "Experience" : {
+
+    },
+    "Export GIF…" : {
+
+    },
+    "Export PNG…" : {
+
+    },
+    "Export…" : {
+
+    },
+    "Facing" : {
+
+    },
+    "Factions" : {
+
+    },
+    "Fatigue" : {
+
+    },
+    "Female" : {
+
+    },
+    "Fight Unarmed" : {
+
+    },
+    "Filter saves" : {
+
+    },
+    "Filter variables" : {
+
+    },
+    "Fire" : {
+
+    },
+    "Flags" : {
+
+    },
+    "Forget" : {
+
+    },
+    "Forwards" : {
+
+    },
+    "Forwards (first to last), backwards (last to first), or to the last frame and back" : {
+
+    },
+    "Frame %lld of %lld" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "Frame %1$lld of %2$lld"
+          }
+        }
+      }
+    },
+    "From" : {
+
+    },
+    "GLOBAL variables, as scripts read them; names are upper case, up to 32 characters." : {
+
+    },
+    "Game" : {
+
+    },
+    "Game installs" : {
+
+    },
+    "Game text" : {
+
+    },
+    "Game time" : {
+
+    },
+    "Game: %@" : {
+
+    },
+    "Gender" : {
+
+    },
+    "Gender %lld" : {
+
+    },
+    "Gender (also changes the body; portrait and voice are chosen separately)" : {
+
+    },
+    "Gender (this character's look doesn't change with it)" : {
+
+    },
+    "Give Back One" : {
+
+    },
+    "Give back one of the %lld picks" : {
+
+    },
+    "Give it back" : {
+
+    },
+    "Gold" : {
+
+    },
+    "Heal & Refill" : {
+
+    },
+    "Heal & Refill Party" : {
+
+    },
+    "Heal & Refill Selected" : {
+
+    },
+    "Helmet" : {
+
+    },
+    "Hex" : {
+
+    },
+    "Hide Paper Doll" : {
+
+    },
+    "Hide items %@ can't use" : {
+
+    },
+    "Hide unusable" : {
+
+    },
+    "High-Level Abilities" : {
+
+    },
+    "High-level abilities" : {
+
+    },
+    "Hit points" : {
+
+    },
+    "Hour" : {
+
+    },
+    "INT" : {
+
+    },
+    "Identified" : {
+
+    },
+    "In World" : {
+
+    },
+    "In game" : {
+
+    },
+    "Innate" : {
+
+    },
+    "Intoxication" : {
+
+    },
+    "Inventory" : {
+
+    },
+    "Item" : {
+
+    },
+    "Item Flags" : {
+
+    },
+    "Items add casts. The game adds their copies when the character rests; Heal & Refill and Casts left add them too." : {
+
+    },
+    "Items and spells that set colours (e.g. some helmets) override these in game." : {
+
+    },
+    "Journal" : {
+
+    },
+    "Journal Entry" : {
+
+    },
+    "Keep Editing" : {
+
+    },
+    "Keep the old name (Escape)" : {
+
+    },
+    "Kept in the save's own strings, as the game keeps a biography written at character creation." : {
+
+    },
+    "Kits" : {
+
+    },
+    "Language" : {
+
+    },
+    "Large" : {
+
+    },
+    "Launcher" : {
+
+    },
+    "Level %lld" : {
+
+    },
+    "Levels" : {
+
+    },
+    "Lifted by Use Any Item: %@" : {
+
+    },
+    "Loop" : {
+
+    },
+    "Lore" : {
+
+    },
+    "Luck" : {
+
+    },
+    "Magic" : {
+
+    },
+    "Magic cold" : {
+
+    },
+    "Magic fire" : {
+
+    },
+    "Main hand" : {
+
+    },
+    "Male" : {
+
+    },
+    "Mark Ready" : {
+
+    },
+    "Mark Spent" : {
+
+    },
+    "Melee" : {
+
+    },
+    "Memorize" : {
+
+    },
+    "Memorize a known spell here" : {
+
+    },
+    "Missile" : {
+
+    },
+    "Morale" : {
+
+    },
+    "Morale break" : {
+
+    },
+    "Morale recovery" : {
+
+    },
+    "Name" : {
+
+    },
+    "Needs %@" : {
+
+    },
+    "Neither the save's own strings nor the game's text have this biography (0x%@)." : {
+
+    },
+    "New Variable" : {
+
+    },
+    "No biography." : {
+
+    },
+    "No effects" : {
+
+    },
+    "No game data." : {
+
+    },
+    "No matching saves" : {
+
+    },
+    "No paper doll" : {
+
+    },
+    "No save open" : {
+
+    },
+    "No saves folder" : {
+
+    },
+    "No saves yet" : {
+
+    },
+    "No spells" : {
+
+    },
+    "No voice set chosen: the character speaks with its own sounds (as joinable NPCs do). Choosing one replaces them." : {
+
+    },
+    "No voice sets" : {
+
+    },
+    "No." : {
+
+    },
+    "None" : {
+
+    },
+    "None can use it" : {
+
+    },
+    "Not %@" : {
+
+    },
+    "Not available" : {
+
+    },
+    "Not found" : {
+
+    },
+    "Not installed" : {
+
+    },
+    "Note (your own; stays a note)" : {
+
+    },
+    "Nothing found." : {
+
+    },
+    "OK" : {
+
+    },
+    "Off-hand" : {
+
+    },
+    "Off-hand weapon" : {
+
+    },
+    "Once it's regained, the higher of the two counts, and %@ may go up to the %@ maximum." : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "Once it's regained, the higher of the two counts, and %1$@ may go up to the %2$@ maximum."
+          }
+        }
+      }
+    },
+    "Only %@" : {
+
+    },
+    "Only the class and race animations can be shown in the world for now." : {
+
+    },
+    "Opcode" : {
+
+    },
+    "Open" : {
+
+    },
+    "Open Save…" : {
+
+    },
+    "Open Settings…" : {
+
+    },
+    "Open in Window" : {
+
+    },
+    "Opening save…" : {
+
+    },
+    "Order" : {
+
+    },
+    "Original caster" : {
+
+    },
+    "Other" : {
+
+    },
+    "Other Folder…" : {
+
+    },
+    "Overview" : {
+
+    },
+    "Paper Doll" : {
+
+    },
+    "Param 1" : {
+
+    },
+    "Param 2" : {
+
+    },
+    "Parameter 1" : {
+
+    },
+    "Parameter 2" : {
+
+    },
+    "Parameter 3" : {
+
+    },
+    "Parameter 4" : {
+
+    },
+    "Parameters" : {
+
+    },
+    "Party" : {
+
+    },
+    "Party gold" : {
+
+    },
+    "Party reputation, 1–20" : {
+
+    },
+    "Passive" : {
+
+    },
+    "Paste" : {
+
+    },
+    "Paste after the selection (⌘V)" : {
+
+    },
+    "Paste here (⌘V)" : {
+
+    },
+    "Pause" : {
+
+    },
+    "Piercing" : {
+
+    },
+    "Play" : {
+
+    },
+    "Portrait" : {
+
+    },
+    "Power" : {
+
+    },
+    "Preset target" : {
+
+    },
+    "Preview size" : {
+
+    },
+    "Probability" : {
+
+    },
+    "Probability from" : {
+
+    },
+    "Probability to" : {
+
+    },
+    "Progress" : {
+
+    },
+    "Put in Container" : {
+
+    },
+    "Put in Slot" : {
+
+    },
+    "Quantity" : {
+
+    },
+    "Quantity (stacks up to %lld)" : {
+
+    },
+    "RRGGBB" : {
+
+    },
+    "Races" : {
+
+    },
+    "Ranged" : {
+
+    },
+    "Reading the game's items…" : {
+
+    },
+    "Reading the game's spells…" : {
+
+    },
+    "Ready — click to mark spent" : {
+
+    },
+    "Redo" : {
+
+    },
+    "Remove" : {
+
+    },
+    "Remove %lld Effects" : {
+
+    },
+    "Remove %lld Entries" : {
+
+    },
+    "Remove %lld Variables" : {
+
+    },
+    "Remove (Delete)" : {
+
+    },
+    "Remove Ability" : {
+
+    },
+    "Remove Effect" : {
+
+    },
+    "Remove Entry" : {
+
+    },
+    "Remove Use" : {
+
+    },
+    "Remove Variable" : {
+
+    },
+    "Remove from Container" : {
+
+    },
+    "Remove from Spellbook" : {
+
+    },
+    "Remove the item (Delete)" : {
+
+    },
+    "Rename" : {
+
+    },
+    "Rename (Return)" : {
+
+    },
+    "Rename: the game's text for this name is replaced in this save only (every use of the name, e.g. on the portrait and in the record). Dialogue that spells the name out keeps the old one." : {
+
+    },
+    "Replace with" : {
+
+    },
+    "Reputation" : {
+
+    },
+    "Requires" : {
+
+    },
+    "Resistances (%)" : {
+
+    },
+    "Resource" : {
+
+    },
+    "Resource 2" : {
+
+    },
+    "Resource 3" : {
+
+    },
+    "Restores spent spells, sorcerer casts and innate uses." : {
+
+    },
+    "Revert to Saved" : {
+
+    },
+    "Ring" : {
+
+    },
+    "Ruled out by %@" : {
+
+    },
+    "STR" : {
+
+    },
+    "Save Changes" : {
+
+    },
+    "Save as Copy" : {
+
+    },
+    "Save as a copy" : {
+
+    },
+    "Save as “%@” (the original stays as it is)" : {
+
+    },
+    "Save bonus" : {
+
+    },
+    "Save the whole action as an animated GIF" : {
+
+    },
+    "Save this frame as a PNG" : {
+
+    },
+    "Saved as “%@”" : {
+
+    },
+    "Saves" : {
+
+    },
+    "Saving creates “%@”; the original stays as it is." : {
+
+    },
+    "Saving throw and dice" : {
+
+    },
+    "Saving throw type" : {
+
+    },
+    "Saving throws" : {
+
+    },
+    "Search animations" : {
+
+    },
+    "Search by name or number" : {
+
+    },
+    "Search by name or resref" : {
+
+    },
+    "Search the game's text (words or a string number)" : {
+
+    },
+    "Search the game's text for another biography" : {
+
+    },
+    "Select a party member" : {
+
+    },
+    "Select a party member whose animation has an inventory image." : {
+
+    },
+    "Select a slot" : {
+
+    },
+    "Selected" : {
+
+    },
+    "Selected: the character shown. Party: everyone in the party." : {
+
+    },
+    "Self" : {
+
+    },
+    "Sets HP to maximum." : {
+
+    },
+    "Shield" : {
+
+    },
+    "Show Paper Doll" : {
+
+    },
+    "Show all items" : {
+
+    },
+    "Show all spells" : {
+
+    },
+    "Show in Finder" : {
+
+    },
+    "Show the paper doll in its own window" : {
+
+    },
+    "Shown behind the character too." : {
+
+    },
+    "Size" : {
+
+    },
+    "Skills" : {
+
+    },
+    "Slashing" : {
+
+    },
+    "Slot" : {
+
+    },
+    "Slot %@ · %@" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "Slot %1$@ · %2$@"
+          }
+        }
+      }
+    },
+    "Small" : {
+
+    },
+    "Solid GIF background" : {
+
+    },
+    "Special" : {
+
+    },
+    "Spells" : {
+
+    },
+    "Spent — click to mark ready" : {
+
+    },
+    "Stolen" : {
+
+    },
+    "Strength" : {
+
+    },
+    "String %@" : {
+
+    },
+    "THAC0" : {
+
+    },
+    "Take a high-level ability from the class's list" : {
+
+    },
+    "Taken as often as the game allows (%lld)" : {
+
+    },
+    "Taken as the game takes them at level-up: passive abilities as effects, the others as innate abilities." : {
+
+    },
+    "Target" : {
+
+    },
+    "Target %u" : {
+
+    },
+    "Target group" : {
+
+    },
+    "Text" : {
+
+    },
+    "That folder isn't a %@ install" : {
+
+    },
+    "That item was copied from another game." : {
+
+    },
+    "The animation is how the character looks in the world too. A male or female animation also sets the character's sex. Monsters' animations have no equipment layers, and some can't use every action." : {
+
+    },
+    "The character's own effects; worn items' effects come from the items" : {
+
+    },
+    "The copy “%@” was saved, but couldn't be opened again: %@ Your edits are still on the original; open the copy to carry on from it." : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "The copy “%1$@” was saved, but couldn't be opened again: %2$@ Your edits are still on the original; open the copy to carry on from it."
+          }
+        }
+      }
+    },
+    "The folder holding the game's save folders (save, mpsave, …), usually ~/Documents/<Game> - Enhanced Edition, or inside the game's container for a Mac App Store copy." : {
+
+    },
+    "The game draws no cloaks, boots, gloves, belts, rings or amulets on the paper doll." : {
+
+    },
+    "The game fills the magic weapon slot itself." : {
+
+    },
+    "The game has no description for this." : {
+
+    },
+    "The game reads this as %@; at most %@" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "The game reads this as %1$@; at most %2$@"
+          }
+        }
+      }
+    },
+    "The game scales permanent thief-skill bonuses from effects (THIEFSCL.2DA); EEditor adds them unscaled." : {
+
+    },
+    "The game you're working with" : {
+
+    },
+    "The journal is empty" : {
+
+    },
+    "The language of names, descriptions and other game text. “As in game” follows the language chosen in the game's options." : {
+
+    },
+    "The spell or item that applied it." : {
+
+    },
+    "The voice set and the sounds it gives, as character creation sets them. Samples can't be played here (the files are Ogg Vorbis)." : {
+
+    },
+    "There are no effects to paste. Copy effects in EEditor first." : {
+
+    },
+    "There's already a variable %@." : {
+
+    },
+    "There's no item to paste. Copy an item in EEditor first." : {
+
+    },
+    "Thief skills" : {
+
+    },
+    "This adds only the spell." : {
+
+    },
+    "This animation has no inventory image." : {
+
+    },
+    "This character has no name to rename." : {
+
+    },
+    "This character's data couldn't be read." : {
+
+    },
+    "This character's data couldn't be read: %@" : {
+
+    },
+    "This container's contents can't be read." : {
+
+    },
+    "This game has no item %@." : {
+
+    },
+    "This game's characters have fixed voices." : {
+
+    },
+    "This item has no charges and doesn't stack" : {
+
+    },
+    "This save" : {
+
+    },
+    "Those effects were copied from another game." : {
+
+    },
+    "Time" : {
+
+    },
+    "Timing" : {
+
+    },
+    "To take an HLA as the game does at level-up (a use per pick, and the record of the pick), use Add… under High-Level Abilities." : {
+
+    },
+    "ToB" : {
+
+    },
+    "Tracking" : {
+
+    },
+    "Triggers: %@" : {
+
+    },
+    "Turn undead" : {
+
+    },
+    "Type" : {
+
+    },
+    "Type a few words from the entry." : {
+
+    },
+    "Typing" : {
+
+    },
+    "Undo" : {
+
+    },
+    "Undroppable" : {
+
+    },
+    "Unidentified" : {
+
+    },
+    "Unlike resting in the game, no time passes and effects stay as they are." : {
+
+    },
+    "Unstealable" : {
+
+    },
+    "Until the original class is regained, only the %@ stars count." : {
+
+    },
+    "Use This Ammunition" : {
+
+    },
+    "Use This Weapon" : {
+
+    },
+    "Value" : {
+
+    },
+    "Values as saved. Where the game adds to one (race, Dexterity, items, spells), the in-game value is shown beside it; ⓘ says what makes it up. The game recalculates lore when the character levels up." : {
+
+    },
+    "Values as saved. Where the game changes one (Strength, Dexterity, Constitution, proficiency, items, spells), the in-game value is shown beside it; ⓘ says what makes it up." : {
+
+    },
+    "Variable name" : {
+
+    },
+    "Variables" : {
+
+    },
+    "View" : {
+
+    },
+    "Voice" : {
+
+    },
+    "WIS" : {
+
+    },
+    "Weapon" : {
+
+    },
+    "Weapon proficiencies" : {
+
+    },
+    "What the game says about it" : {
+
+    },
+    "What this opcode's parameters mean (IESDP)" : {
+
+    },
+    "Which game is this save from?" : {
+
+    },
+    "With an inventory image" : {
+
+    },
+    "Your own" : {
+
+    },
+    "Your own portraits go in the game's Documents folder, under portraits: one BMP for both sizes, or a pair ending in L (large) and M (medium)." : {
+
+    },
+    "bits: 1 spell, 2 breath, 4 death, 8 wands, 16 polymorph" : {
+
+    },
+    "doubled by an item" : {
+
+    },
+    "e.g. MY_QUEST" : {
+
+    },
+    "hour" : {
+
+    },
+    "main hand" : {
+
+    },
+    "max %lld" : {
+
+    },
+    "no inventory image" : {
+
+    },
+    "none" : {
+
+    },
+    "of %lld%@" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "of %1$lld%2$@"
+          }
+        }
+      }
+    },
+    "off-hand" : {
+
+    },
+    "or" : {
+
+    },
+    "saved" : {
+
+    },
+    "seconds (ticks for timing 10)" : {
+
+    },
+    "this save" : {
+
+    },
+    "×%lld" : {
+
+    },
+    "–" : {
+
+    },
+    "—" : {
+
+    },
+    "“%@” has unsaved changes" : {
+
+    }
+  },
+  "version" : "1.0"
+}

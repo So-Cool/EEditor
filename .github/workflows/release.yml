@@ -1,0 +1,56 @@
+name: Release
+
+# Pushing a tag like v0.1 builds the app, publishes it as a GitHub release
+# and, if the TAP_GITHUB_TOKEN secret is set, updates the Homebrew cask in
+# So-Cool/homebrew-tap.
+on:
+  push:
+    tags: ["v*"]
+
+permissions:
+  contents: write
+
+jobs:
+  release:
+    name: Build and publish
+    runs-on: macos-15
+    env:
+      TAP_GITHUB_TOKEN: ${{ secrets.TAP_GITHUB_TOKEN }}
+    steps:
+      - uses: actions/checkout@v5
+
+      - name: Select Xcode
+        run: sudo xcode-select -s /Applications/Xcode_16.4.app
+
+      - name: Install XcodeGen
+        run: brew install xcodegen
+
+      # The version and build number come from project.yml;
+      # the script stops unless the tag is v<version>.
+      # Tests (game-data tests skip) plus a universal ad-hoc signed build,
+      # zipped into dist/.
+      # Sets VERSION, ZIP and SHA256 for the steps below.
+      - name: Test, build and package
+        env:
+          RELEASE_TAG: ${{ github.ref_name }}
+        run: scripts/release.sh
+
+      - name: Publish the release
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh release create "$GITHUB_REF_NAME" "$ZIP" \
+            --title "EEditor $VERSION" \
+            --generate-notes \
+            --notes "Install with \`brew install --cask So-Cool/tap/eeditor\`. The app is not notarized: see \"Installation\" in the README to open it from this download instead. Back up your saves: EEditor writes edited copies and never overwrites a save, but it is experimental."
+
+      - name: Update the Homebrew cask
+        if: env.TAP_GITHUB_TOKEN != ''
+        run: |
+          git clone "https://x-access-token:${TAP_GITHUB_TOKEN}@github.com/So-Cool/homebrew-tap.git" tap
+          cd tap
+          sed -i '' -E "s/^  version \".*\"/  version \"$VERSION\"/; s/^  sha256 \".*\"/  sha256 \"$SHA256\"/" Casks/eeditor.rb
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -am "Update eeditor to $VERSION"
+          git push

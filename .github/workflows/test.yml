@@ -1,0 +1,40 @@
+name: Test
+
+on:
+  push:
+    branches: [master, dev, dev-*]
+  pull_request:
+
+concurrency:
+  group: test-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  test:
+    runs-on: macos-15
+    steps:
+      - uses: actions/checkout@v5
+
+      - name: Select Xcode
+        run: sudo xcode-select -s /Applications/Xcode_16.4.app
+
+      # Round trips on the committed fixture saves run;
+      # tests needing game data skip (EEDITOR_*_DIR variables not set).
+      # Swift Testing's summary doesn't count skips, so they're counted.
+      - name: Core tests
+        run: |
+          set -o pipefail
+          swift test --package-path Packages/EEditorCore 2>&1 | tee test.log
+          echo "$(grep -c ' skipped: ' test.log || true) tests skipped (no game data on CI)" | tee -a "$GITHUB_STEP_SUMMARY"
+          grep -E '^. Test run with' test.log | tee -a "$GITHUB_STEP_SUMMARY"
+
+      - name: Install XcodeGen
+        run: brew install xcodegen
+
+      - name: Build app
+        run: |
+          xcodegen generate
+          xcodebuild build \
+            -project EEditor.xcodeproj -scheme EEditor \
+            -configuration Debug -destination 'generic/platform=macOS' \
+            CODE_SIGN_IDENTITY=- CODE_SIGN_STYLE=Manual DEVELOPMENT_TEAM=
